@@ -1,0 +1,4 @@
+﻿image,faces_detected,status
+01_person.png,1,review
+02_cat.png,0,not_detected
+03_person_side.png,0,not_detected
